@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@clerk/nextjs": "^7.0.6",
+    "lucide-react": "^1.0.1",
+    "pip": "^0.0.1",
+    "recharts": "^3.8.0",
+    "thirdweb": "^5.119.4"
+  }
+}
